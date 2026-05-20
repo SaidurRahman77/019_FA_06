@@ -1,0 +1,12 @@
+# 1. Create Flutter project
+flutter create flutter_assignment6
+cd flutter_assignment6
+
+# 2. Replace lib/ with the 3 files from the ZIP
+
+# 3. Push to GitHub
+git init
+git add .
+git commit -m "Flutter Assignment 6 - Task 1 & Task 2"
+git remote add origin https://github.com/YOUR_USERNAME/Flutter-Assignment6
+git push -u origin main
